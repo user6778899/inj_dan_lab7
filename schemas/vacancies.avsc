@@ -1,0 +1,11 @@
+{
+  "type": "record",
+  "name": "Vacancy",
+  "namespace": "lab7",
+  "fields": [
+    { "name": "vacancy_id", "type": "int" },
+    { "name": "name", "type": "string" },
+    { "name": "description", "type": "string" },
+    { "name": "sent_at", "type": "string" }
+  ]
+}

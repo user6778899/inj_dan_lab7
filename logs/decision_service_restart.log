@@ -1,0 +1,80 @@
+C:\Users\idleb\Desktop\инжДан\lab7\decision_service.py:17: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+  consumer = KafkaConsumer(
+C:\Users\idleb\Desktop\инжДан\lab7\decision_service.py:87: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  main()
+processed 1: vacancy_id=107235920 grade=lead format=удалённо
+processed 2: vacancy_id=107045223 grade=unknown format=удалённо
+processed 3: vacancy_id=107027586 grade=unknown format=офис
+processed 4: vacancy_id=106796635 grade=unknown format=не указано
+processed 5: vacancy_id=106594031 grade=unknown format=удалённо
+processed 6: vacancy_id=106590542 grade=senior format=удалённо
+processed 7: vacancy_id=106523905 grade=middle format=удалённо
+processed 8: vacancy_id=106521044 grade=lead format=гибрид
+processed 9: vacancy_id=106506919 grade=middle format=гибрид
+processed 10: vacancy_id=106350000 grade=lead format=удалённо
+processed 11: vacancy_id=106333553 grade=unknown format=гибрид
+processed 12: vacancy_id=106050736 grade=unknown format=не указано
+processed 13: vacancy_id=106042869 grade=unknown format=удалённо
+processed 14: vacancy_id=106042765 grade=unknown format=не указано
+processed 15: vacancy_id=105637960 grade=junior format=офис
+processed 16: vacancy_id=105106354 grade=unknown format=офис
+processed 17: vacancy_id=104970252 grade=senior format=гибрид
+processed 18: vacancy_id=104870373 grade=middle format=офис
+processed 19: vacancy_id=102055797 grade=middle format=удалённо
+processed 20: vacancy_id=101951553 grade=junior format=удалённо
+processed 21: vacancy_id=101514782 grade=unknown format=удалённо
+processed 22: vacancy_id=100837606 grade=unknown format=гибрид
+processed 23: vacancy_id=94846851 grade=senior format=гибрид
+processed 24: vacancy_id=86299667 grade=senior format=офис
+processed 25: vacancy_id=83395419 grade=middle format=удалённо
+processed 26: vacancy_id=107217565 grade=lead format=не указано
+processed 27: vacancy_id=107215872 grade=unknown format=офис
+processed 28: vacancy_id=107215774 grade=lead format=гибрид
+processed 29: vacancy_id=107211753 grade=unknown format=гибрид
+processed 30: vacancy_id=107205530 grade=unknown format=офис
+processed 31: vacancy_id=107201373 grade=senior format=не указано
+processed 32: vacancy_id=107198611 grade=lead format=удалённо
+processed 33: vacancy_id=107196523 grade=senior format=удалённо
+processed 34: vacancy_id=107196286 grade=unknown format=гибрид
+processed 35: vacancy_id=107191348 grade=lead format=удалённо
+processed 36: vacancy_id=107191181 grade=middle format=удалённо
+processed 37: vacancy_id=107188817 grade=lead format=не указано
+processed 38: vacancy_id=107185689 grade=middle format=удалённо
+processed 39: vacancy_id=107185025 grade=lead format=удалённо
+processed 40: vacancy_id=107180516 grade=lead format=удалённо
+processed 41: vacancy_id=107179819 grade=senior format=удалённо
+processed 42: vacancy_id=107178462 grade=unknown format=не указано
+processed 43: vacancy_id=107174797 grade=senior format=удалённо
+processed 44: vacancy_id=107163382 grade=middle format=не указано
+processed 45: vacancy_id=107159497 grade=unknown format=удалённо
+processed 46: vacancy_id=107159429 grade=unknown format=удалённо
+processed 47: vacancy_id=107137311 grade=middle format=офис
+processed 48: vacancy_id=107005863 grade=unknown format=удалённо
+processed 49: vacancy_id=107005569 grade=unknown format=удалённо
+processed 50: vacancy_id=106999060 grade=unknown format=удалённо
+processed 51: vacancy_id=106996312 grade=unknown format=офис
+processed 52: vacancy_id=106995113 grade=middle format=удалённо
+processed 53: vacancy_id=106921350 grade=unknown format=гибрид
+processed 54: vacancy_id=106920713 grade=middle format=офис
+processed 55: vacancy_id=106919937 grade=unknown format=удалённо
+processed 56: vacancy_id=106906004 grade=junior format=удалённо
+processed 57: vacancy_id=106877454 grade=senior format=удалённо
+processed 58: vacancy_id=106737369 grade=senior format=удалённо
+processed 59: vacancy_id=106706955 grade=unknown format=офис
+processed 60: vacancy_id=106698399 grade=middle format=гибрид
+processed 61: vacancy_id=106587281 grade=middle format=удалённо
+processed 62: vacancy_id=106466112 grade=senior format=удалённо
+processed 63: vacancy_id=106463824 grade=unknown format=не указано
+processed 64: vacancy_id=106430110 grade=senior format=удалённо
+processed 65: vacancy_id=106289062 grade=unknown format=гибрид
+processed 66: vacancy_id=106287795 grade=unknown format=удалённо
+processed 67: vacancy_id=106272601 grade=lead format=не указано
+processed 68: vacancy_id=106199455 grade=lead format=удалённо
+processed 69: vacancy_id=106138278 grade=middle format=гибрид
+processed 70: vacancy_id=106021179 grade=middle format=гибрид
+processed 71: vacancy_id=106007277 grade=middle format=удалённо
+processed 72: vacancy_id=106005775 grade=unknown format=удалённо
+processed 73: vacancy_id=105998581 grade=lead format=офис
+processed 74: vacancy_id=105994259 grade=middle format=гибрид
+processed 75: vacancy_id=105993066 grade=lead format=гибрид
+Обработано сервисом модели: 75

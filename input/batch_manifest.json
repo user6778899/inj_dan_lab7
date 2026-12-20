@@ -1,0 +1,12 @@
+{
+  "source_table": "silver.vacancies",
+  "segment": "Python-разработчик (variant 2)",
+  "eligible_rows": 3731,
+  "duplicates_skipped": 18,
+  "selected_rows": 150,
+  "sort": [
+    "published_at DESC",
+    "vacancy_id numeric DESC"
+  ],
+  "deduplicated_by": "exact description"
+}

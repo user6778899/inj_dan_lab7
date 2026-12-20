@@ -1,0 +1,11 @@
+C:\Users\idleb\Desktop\инжДан\lab7\consumer_sink.py:40: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+  consumer = KafkaConsumer(
+Сохранено в Iceberg: 10; всего ID: 85
+Сохранено в Iceberg: 20; всего ID: 95
+Сохранено в Iceberg: 30; всего ID: 105
+Сохранено в Iceberg: 40; всего ID: 115
+Сохранено в Iceberg: 50; всего ID: 125
+Сохранено в Iceberg: 60; всего ID: 135
+Сохранено в Iceberg: 70; всего ID: 145
+Сохранено в Iceberg: 75; всего ID: 150
+ConsumerSink завершил работу, записано новых строк: 75

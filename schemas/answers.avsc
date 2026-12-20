@@ -1,0 +1,12 @@
+{
+  "type": "record",
+  "name": "DecisionAnswer",
+  "namespace": "lab7",
+  "fields": [
+    { "name": "vacancy_id", "type": "int" },
+    { "name": "grade", "type": "string" },
+    { "name": "work_format", "type": "string" },
+    { "name": "model", "type": "string" },
+    { "name": "answered_at", "type": "string" }
+  ]
+}
